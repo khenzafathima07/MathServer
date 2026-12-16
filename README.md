@@ -32,6 +32,7 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
+```
 math.html
  
 <!DOCTYPE html>
@@ -134,7 +135,7 @@ urlpatterns = [
    path('',views.surfacearea,name="areaofsurfaceroot")
 ]
 
-
+```
 ## RESULT:
 <img width="1191" height="511" alt="Screenshot 2026-11-30 211956" src="https://github.com/user-attachments/assets/3fc86f33-1158-4e1c-8699-bdac1a2a7a78" />
 The program for performing server side processing is completed successfully.
